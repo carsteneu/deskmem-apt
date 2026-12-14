@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 14 Dec 2026 18:32:23 +0000
+Date: Mon, 14 Dec 2026 22:35:30 +0000
 Description: DeskMem Signed APT Repository
 Label: deskmem
 Origin: deskmem
 Suite: stable
 MD5Sum:
- 718ca51a5621a188aeda4311b05821ae             1119 Release
- 2507b503618630337ae65684a90fd632             2697 main/binary-amd64/Packages
- bcf8c2355d2e063466d9d854c4ff0fa8             1083 main/binary-amd64/Packages.gz
+ 9a3381b54a30b4e415a86879021bde36             1491 Release
+ f86a49649eaad3be08f7bd0e822e694e             3721 main/binary-amd64/Packages
+ bdbbac15157f0b978e888d8a90e83f5c             1200 main/binary-amd64/Packages.gz
 SHA1:
- c3f8f9b4c24b1a0d819b0e0a7c78b4475013b705             1119 Release
- 55634e6f8480f4b1e0009a183ed514f56311445c             2697 main/binary-amd64/Packages
- 6998833b164ec5b6d1e0591e431059f13532c6d8             1083 main/binary-amd64/Packages.gz
+ 921f5b2b5fbd60b9dcf22431aa1309ddeb54f244             1491 Release
+ f758ea60c74ee26e4aae371acb1a004d3aaf403b             3721 main/binary-amd64/Packages
+ e34ffddfc5b9739c2a6e7d0f209bd6f414bab7e1             1200 main/binary-amd64/Packages.gz
 SHA256:
- ef1cb3dd01dc9e2452f93835848f3c0f9e96ee151ad77eb8b0b061b1d2a0be62             1119 Release
- 3c4ca5df97ad26f0622b8be3719a6d48f945e6b109f30548ea828c142dd36a90             2697 main/binary-amd64/Packages
- 5b1f6105637af24fc342f06f89e4db5ec09c2348aca58e1ebf6b2b2f2ccf5e4b             1083 main/binary-amd64/Packages.gz
+ e504c22f91d1fb542c4a70449d2cb4343666f4ee5b98464ad396628bb848a57a             1491 Release
+ d15cf22a358717501b27839ecb313b31346881d1c675029eeea927dac1114147             3721 main/binary-amd64/Packages
+ 2a739c5f6054877f06b510e94cd27da0ebf47991371dc10e6479ec1a9e73beef             1200 main/binary-amd64/Packages.gz
 SHA512:
- 4a983640fdfe31e338388b1a9e513dc6651b84606c9239e69aca9057dae3979e3e0e1c5afe3606df631a46a337480a81f82dec61b31c4c66420d1b193210e7ae             1119 Release
- 56ea96a230dfc2d072713a0cc2043e256a8c674095f7ff2493bc32eecd99baa65ea9c2884c434d4f2830aba2f0836024f1a4bf757c9360afaffa2cdc62ec33da             2697 main/binary-amd64/Packages
- 1c4019fc98cf7b7d0c4d2c76db738c81227ac6aedbc9f30720e56302a26343d47c0e79e931a9d789e5482cf13b25c6a606b3839a62b87f9650a53f8b46aff16d             1083 main/binary-amd64/Packages.gz
+ 696fd9e138ed7e2dc77878ba12928614eea030a188ceaa6cfbde5aa0d4f898930dd299372fc1cdb22178a44a6572309d68a69ae090a2d310632c8af91be256f5             1491 Release
+ f71b4051b834e3d6ff9cddac4c663f4b277ed8dd2f828ffaab67db9f54c2238e61504bd993e05c5679828c3de6dfc8a38035596a0d1c848f9fa953a43e0ef623             3721 main/binary-amd64/Packages
+ 0c180d582b1eeef7fb91de408d397755a74b70f8e534ad5e17f8e50dc2b3a116e9d40e43b8ad29a16da2437455b5704790c2ae0b7d532d4de38e87d65719d911             1200 main/binary-amd64/Packages.gz
