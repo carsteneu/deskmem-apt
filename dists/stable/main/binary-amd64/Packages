@@ -1,0 +1,17 @@
+Package: deskmem-archive-keyring
+Version: 1.0.0
+Architecture: all
+Maintainer: deskmem <apt@deskmem.local>
+Installed-Size: 4
+Filename: pool/main/d/deskmem/deskmem-archive-keyring_1.0.0_all.deb
+Size: 2230
+MD5sum: ea314d67d7de5718e877aebba7877e29
+SHA1: 186b20c8ce28e970d665f64f50ea983c0f30a20d
+SHA256: f523815ebce01f64417f068bb73d7392c88c3ba787d237ae88daf0acc0024e81
+Section: misc
+Priority: optional
+Description: APT archive keyring and repository source for deskmem
+ Installs /usr/share/keyrings/deskmem-archive-keyring.gpg and
+ /etc/apt/sources.list.d/deskmem.sources so sudo apt update && sudo apt upgrade
+ tracks official signed deskmem releases.
+

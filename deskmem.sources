@@ -1,0 +1,6 @@
+Types: deb
+URIs: https://carsteneu.github.io/deskmem-apt
+Suites: stable
+Components: main
+Architectures: amd64
+Signed-By: /usr/share/keyrings/deskmem-archive-keyring.gpg

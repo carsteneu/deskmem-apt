@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Mon, 14 Dec 2026 18:30:34 +0000
+Description: DeskMem Signed APT Repository
+Label: deskmem
+Origin: deskmem
+Suite: stable
+MD5Sum:
+ ba9e4d52948fe60dbb496068c37dd05d              649 main/binary-amd64/Packages
+ ce4c3b84ba0f23a18a4270120cecb8d4              421 main/binary-amd64/Packages.gz
+SHA1:
+ 9bfe10ed0bc7ac5f7ce592d68ab51d49364b6a7b              649 main/binary-amd64/Packages
+ c6342c62ada74c40e38a1b96ab35d7d535c22853              421 main/binary-amd64/Packages.gz
+SHA256:
+ 5b12286324856e9a174475f35e30a3b3f5333f829bcefbf1b6e7893cca73bfc3              649 main/binary-amd64/Packages
+ e3b2170a1c45efa8fff78016a9d0ad04c4e064a4e20ba66275dc47661a910e94              421 main/binary-amd64/Packages.gz
+SHA512:
+ 4f7f98e2dec462211da01617f6d9e1181599e38a40f5950abf5cedef93eeed79f58d6d38a7f884af2e553cf1d71a0c5966e009d3ae149990d71e89b2ed087ac4              649 main/binary-amd64/Packages
+ bec3fd6aaa9d006fb864e7e4d09ceddcb399da807b1449277d21f5111287dbdcca0c51e0cc3a5a53cda84fd5a40c4fa2a55cda7f65739ed262ba48ecb02ebd0b              421 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQJGBAEBCgAwFiEE7OQPwTwkPbWaZRboGtF3rslwRtQFAmsgNcoSHGFwdEBkZXNr
+bWVtLmxvY2FsAAoJEBrRd67JcEbUpY0QAI/59AzWiX2VBgM4oXi7r7FnLAd1wcji
+9LX4XxiIJgR5uONdjlOkhDoc1VwtZaIYAa3tXv9RhihSw4gw+OBLgqNz+CB3v+5+
+NVHBKdy/MJvScqYPg7iePcpqC6eLbxb6KPr5Ji61XIZaIjiWn3FPmdwRCLkHkWeT
+WGbpPbJ46gSuzNhonlKgKcC5/KyCsjqhzlj2R2vlAiBakExP7PbbcnEgy+qbK2fi
+o+Qz4yGQ5WhakDq1G3yRm+I0T19ugYbciPYGp0WEd+fZtVYMI6brRvksdGPLu3ea
+wwIXAorZftx8xf67Iu5Mq29zeBxZaG6pk1l+W1wL3QS5KL/kTFZYmFVh1mKBGYuV
+bJc5pHyYy4sN8g9iLw4jLGogZqSmENU7lsfGShdOjcnAnQsQ+aPjJMiZiZpIIIFd
+woR9sVxnWvSOxMPZs4xtBmYMzKwrDfQcNtLdeateCKwreZH5qnOqp6w1rYhCsTvW
+6VWajyBRd63JRckILoDyBKbDHxISzNI6XuuU/dfcy7mLYij4vp5dtkyKFN8sZulS
+DtTcBL8pW+E4t60abfpRI8O+bz6VWATlyn2Ln6Q9AO5W5sYO9nAtaTSMGgDPbYDt
+eE5/5BcOwmlmpnkWmNfa9SOEtqLMXQLKWzsDoHGfQSFWLOZwNRZwITe1SwaTNjkN
+83Syk/H1MVUG
+=le9N
+-----END PGP SIGNATURE-----
