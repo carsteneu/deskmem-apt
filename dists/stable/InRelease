@@ -4,37 +4,41 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 14 Dec 2026 18:30:34 +0000
+Date: Mon, 14 Dec 2026 18:32:23 +0000
 Description: DeskMem Signed APT Repository
 Label: deskmem
 Origin: deskmem
 Suite: stable
 MD5Sum:
- ba9e4d52948fe60dbb496068c37dd05d              649 main/binary-amd64/Packages
- ce4c3b84ba0f23a18a4270120cecb8d4              421 main/binary-amd64/Packages.gz
+ 718ca51a5621a188aeda4311b05821ae             1119 Release
+ 2507b503618630337ae65684a90fd632             2697 main/binary-amd64/Packages
+ bcf8c2355d2e063466d9d854c4ff0fa8             1083 main/binary-amd64/Packages.gz
 SHA1:
- 9bfe10ed0bc7ac5f7ce592d68ab51d49364b6a7b              649 main/binary-amd64/Packages
- c6342c62ada74c40e38a1b96ab35d7d535c22853              421 main/binary-amd64/Packages.gz
+ c3f8f9b4c24b1a0d819b0e0a7c78b4475013b705             1119 Release
+ 55634e6f8480f4b1e0009a183ed514f56311445c             2697 main/binary-amd64/Packages
+ 6998833b164ec5b6d1e0591e431059f13532c6d8             1083 main/binary-amd64/Packages.gz
 SHA256:
- 5b12286324856e9a174475f35e30a3b3f5333f829bcefbf1b6e7893cca73bfc3              649 main/binary-amd64/Packages
- e3b2170a1c45efa8fff78016a9d0ad04c4e064a4e20ba66275dc47661a910e94              421 main/binary-amd64/Packages.gz
+ ef1cb3dd01dc9e2452f93835848f3c0f9e96ee151ad77eb8b0b061b1d2a0be62             1119 Release
+ 3c4ca5df97ad26f0622b8be3719a6d48f945e6b109f30548ea828c142dd36a90             2697 main/binary-amd64/Packages
+ 5b1f6105637af24fc342f06f89e4db5ec09c2348aca58e1ebf6b2b2f2ccf5e4b             1083 main/binary-amd64/Packages.gz
 SHA512:
- 4f7f98e2dec462211da01617f6d9e1181599e38a40f5950abf5cedef93eeed79f58d6d38a7f884af2e553cf1d71a0c5966e009d3ae149990d71e89b2ed087ac4              649 main/binary-amd64/Packages
- bec3fd6aaa9d006fb864e7e4d09ceddcb399da807b1449277d21f5111287dbdcca0c51e0cc3a5a53cda84fd5a40c4fa2a55cda7f65739ed262ba48ecb02ebd0b              421 main/binary-amd64/Packages.gz
+ 4a983640fdfe31e338388b1a9e513dc6651b84606c9239e69aca9057dae3979e3e0e1c5afe3606df631a46a337480a81f82dec61b31c4c66420d1b193210e7ae             1119 Release
+ 56ea96a230dfc2d072713a0cc2043e256a8c674095f7ff2493bc32eecd99baa65ea9c2884c434d4f2830aba2f0836024f1a4bf757c9360afaffa2cdc62ec33da             2697 main/binary-amd64/Packages
+ 1c4019fc98cf7b7d0c4d2c76db738c81227ac6aedbc9f30720e56302a26343d47c0e79e931a9d789e5482cf13b25c6a606b3839a62b87f9650a53f8b46aff16d             1083 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJGBAEBCgAwFiEE7OQPwTwkPbWaZRboGtF3rslwRtQFAmsgNcoSHGFwdEBkZXNr
-bWVtLmxvY2FsAAoJEBrRd67JcEbUpY0QAI/59AzWiX2VBgM4oXi7r7FnLAd1wcji
-9LX4XxiIJgR5uONdjlOkhDoc1VwtZaIYAa3tXv9RhihSw4gw+OBLgqNz+CB3v+5+
-NVHBKdy/MJvScqYPg7iePcpqC6eLbxb6KPr5Ji61XIZaIjiWn3FPmdwRCLkHkWeT
-WGbpPbJ46gSuzNhonlKgKcC5/KyCsjqhzlj2R2vlAiBakExP7PbbcnEgy+qbK2fi
-o+Qz4yGQ5WhakDq1G3yRm+I0T19ugYbciPYGp0WEd+fZtVYMI6brRvksdGPLu3ea
-wwIXAorZftx8xf67Iu5Mq29zeBxZaG6pk1l+W1wL3QS5KL/kTFZYmFVh1mKBGYuV
-bJc5pHyYy4sN8g9iLw4jLGogZqSmENU7lsfGShdOjcnAnQsQ+aPjJMiZiZpIIIFd
-woR9sVxnWvSOxMPZs4xtBmYMzKwrDfQcNtLdeateCKwreZH5qnOqp6w1rYhCsTvW
-6VWajyBRd63JRckILoDyBKbDHxISzNI6XuuU/dfcy7mLYij4vp5dtkyKFN8sZulS
-DtTcBL8pW+E4t60abfpRI8O+bz6VWATlyn2Ln6Q9AO5W5sYO9nAtaTSMGgDPbYDt
-eE5/5BcOwmlmpnkWmNfa9SOEtqLMXQLKWzsDoHGfQSFWLOZwNRZwITe1SwaTNjkN
-83Syk/H1MVUG
-=le9N
+iQJGBAEBCgAwFiEE7OQPwTwkPbWaZRboGtF3rslwRtQFAmsgNjcSHGFwdEBkZXNr
+bWVtLmxvY2FsAAoJEBrRd67JcEbUvhwP/jpCyRVDBQoV8JcoMrlob9ys4vHIz5Wm
+NE6CdozutF98k2rLuGFyAAbRsaaSaZEH8AqPm1D8rNWk1Z6K+lIdVhpiQsgpS/iU
+juDqkQteGSZC5ZQ9qq7poaZ0RMF0ezo+syLu7kGrCy2TfpWl6E9BeVzF5o1iFthc
+gf23qO3Z6nJhBBdnVbgL2EtYys0b4Xvi6G2CxTmDTen6G+d7Dcdul7GQM/ex+fN6
+lmRJMaRtqHsp1AYXvSJHZ6ArMwIt7Uh5nag5WcAzSfKxcQhlYcwret7iTdeUB5hF
+VengZ2pW1EFzBQudYUFdnGJ67C+nb+E3oKz5uaA48isVk5w+ZERjWrNFIfx0IS1e
+SVgDFjo1G+6ueSrKy5RUm14zigCNrUOPmW2XVW5d8kbL/j2wKwA5ieSghO33vqjI
+SuMSW/WcnfjTdkIHi2ZEAiOOCVic7Ak51fwhS6lCQypXMpN3R1reIKHwo5r/WhoN
+DIpKnebvnbm/Ho+zqSseFmLNdEMsV7RUQjSvGD+R4VIuyq50bsRdYjbMEQ607YMW
+GGWEKhA4XjcjHWKIlHcnjSq81FkvEcByVEmV7OBzrlIxLFGxFAy4BODC/8zspGx9
+LgyxzWCzDHsgVe4QPvjofxgh3F5KF1TWlTpqX9iGD/eAjm4rzuZkgWaS3YbtC5t6
+UFay+zGN5BKa
+=6xNW
 -----END PGP SIGNATURE-----
