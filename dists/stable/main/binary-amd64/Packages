@@ -298,16 +298,41 @@ Description: desktop working memory (daemon and user interface)
  .
  Deliberately not included: cloud sync, telemetry, remote control.
 
+Package: deskmem
+Version: 0.9.7
+Architecture: amd64
+Maintainer: deskmem <deskmem@localhost>
+Installed-Size: 47040
+Depends: libc6, libxcb1, systemd, libgtk-3-0, libwebkit2gtk-4.1-0, libayatana-appindicator3-1 | libappindicator3-1
+Recommends: apparmor
+Filename: pool/main/d/deskmem/deskmem_0.9.7_amd64.deb
+Size: 15220710
+MD5sum: 4fd2ca2b0056de31c1d330c5daf060c3
+SHA1: c8a46c031bf30cf19a7a762c36d167d307a80ec4
+SHA256: dc3e8c48b86f28b6afa48f56461bbbcf75dc4b8be0bac4919aa48ee21932f630
+Section: utils
+Priority: optional
+Description: desktop working memory (daemon and user interface)
+ Records what was worked on: focus segments with window title, file path and
+ category, as a searchable timeline.
+ .
+ Nothing is written before the permission in the first-run dialog. Before that
+ neither database nor key exists. The default is the facsimile (arrangement of
+ the elements, no readable content); real window images only for explicitly
+ approved applications.
+ .
+ Deliberately not included: cloud sync, telemetry, remote control.
+
 Package: deskmem-archive-keyring
 Version: 1.0.0
 Architecture: all
 Maintainer: deskmem <apt@deskmem.local>
 Installed-Size: 4
 Filename: pool/main/d/deskmem/deskmem-archive-keyring_1.0.0_all.deb
-Size: 2234
-MD5sum: 52a33c9b5840119a6258e49b729a0685
-SHA1: 8214fdf58d5b3ca061902d288200ec29f91b6d8c
-SHA256: 173c80165f727ece92c0e7c87caced7ae4b51f2e0da3b1dba8479dd43195fcf8
+Size: 2232
+MD5sum: 1fe75a807755c6e6004401fe353cf089
+SHA1: 75c8469cda5985caa8486bc72ef8c72eecca7828
+SHA256: 290ab25909b303337a6f7d091f0f598f33b1e5e528cd351c371992b72e3ca82c
 Section: misc
 Priority: optional
 Description: APT archive keyring and repository source for deskmem
